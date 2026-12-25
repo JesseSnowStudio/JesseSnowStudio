@@ -1,16 +1,38 @@
-## Hi there 👋
+# Morning, I'm JesseSnowStudio
 
-<!--
-**JesseSnowStudio/JesseSnowStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small tools, big plans. Indie hacker.
 
-Here are some ideas to get you started:
+> Good morning! Thinking about type systems. Mostly TypeScript & React. Loves bouldering. 🔐 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 🧪 Exploring databases
+- 📚 Learning Rust and Julia
+- 🔨 Building a parser for an obscure format
+
+### Things I build with
+
+- Java
+- Python & FastAPI
+- Rust
+- Zig
+- JavaScript & Node.js
+- Perl
+- Swift
+
+### Languages
+
+- French & Portuguese speaker
+
+### On my radar
+
+- automation
+- CLI design
+
+### Who am I
+
+- 🎯 Interested in automation and CLI design
+- 🗣️ Native Italian, conversational Bulgarian
+- 🔭 Currently building a data pipeline
+
+_Thanks for reading — feel free to look around._
